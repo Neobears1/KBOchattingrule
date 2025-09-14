@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚾️ KBO 수다방 규칙 ⚾️</title>
+    <style>
+        /* 웹페이지 전체 기본 스타일 */
+        body {
+            font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 규칙 컨테이너 박스 */
+        .rule-container {
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            text-align: left;
+            box-sizing: border-box;
+        }
+
+        /* 제목 스타일 */
+        h1 {
+            text-align: center;
+            font-size: 2.2em;
+            color: #d32f2f; /* 야구공 솔기 색상 */
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* 주요 강조 문구 */
+        .highlight {
+            font-size: 1.1em;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        /* 경고 문구 스타일 */
+        .warning-box {
+            background-color: #ffebee;
+            color: #c62828;
+            border-left: 5px solid #d32f2f;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        /* 규칙 목록 스타일 */
+        .rule-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .rule-list li {
+            background-color: #fafafa;
+            border-left: 3px solid #ffab00; /* 야구 배트 색상 */
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            position: relative;
+            font-size: 0.95em;
+        }
+
+        .rule-list li strong {
+            color: #1a237e; /* 네이비 색상으로 강조 */
+        }
+        
+        /* 엑스(X) 표시 */
+        .rule-list li .no-go {
+            color: #e53935;
+            font-weight: bold;
+        }
+
+        /* 작은 글씨 (예: *타 팀 분위기...) */
+        .sub-text {
+            display: block;
+            font-size: 0.8em;
+            color: #757575;
+            margin-top: 5px;
+        }
+
+        /* 본인 책임 문구 */
+        .disclaimer {
+            font-size: 0.8em;
+            color: #888;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        /* 버튼 컨테이너 */
+        .button-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* 버튼 스타일 */
+        .contact-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        
+        .contact-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="rule-container">
+        <h1>
+            <span style="font-size: 1.2em;">⚾️</span> 규칙 <span style="font-size: 1.2em;">⚾️</span>
+        </h1>
+        <p class="highlight">
+            &lt; 닉네임은 응원하는 팀 관련된 것으로 해주세요 &gt;
+        </p>
+        <p>
+            이 방은 10개 구단 팬들이 모두 모여있는 오픈채팅방입니다.<br>
+            <span class="highlight" style="color: #43a047;">🎖 대화 시 상대와 타 팀 팬들을 존중해주세요🎖</span>
+        </p>
+        <p class="disclaimer">
+            아래 규칙을 읽지 않고 생기는 일에 대한 책임은 본인에게 있습니다.
+        </p>
+
+        <div class="warning-box">
+            ⚠️경고 3회 누적 시 강퇴 (상황에 따라 관리자가 재량껏 즉시 강퇴 가능)
+        </div>
+
+        <ul class="rule-list">
+            <li>
+                <strong>협의되지 않은 홍보 금지</strong> (개인오픈톡 & 유튜브 & 뉴스픽 등)
+            </li>
+            <li>
+                <strong>욕설&amp;상대 존중에 어긋나는 행위 금지</strong>(반말)
+            </li>
+            <li>
+                <strong>상대 팀 비하, 과도한 자팀 비하 금지</strong>(비난 가능)
+                <span class="sub-text">*타 팀 분위기 봐가면서 해주세요*</span>
+            </li>
+            <li>
+                <strong>정치 이야기 및 언급/국가 비상사태 비하</strong> <span class="no-go">❌️</span>
+            </li>
+            <li>
+                <strong>도배/만능봇/어그로</strong><span class="no-go">❌️</span>
+                <span class="sub-text">*발생 시 모든 운영진을 호출해주세요*</span>
+            </li>
+            <li>
+                <strong>티켓,야구용품,게임 계정 등등 판매,거래,나눔</strong>(소유권 이전 행위)<span class="no-go">❌️</span>
+            </li>
+            <li>
+                <strong>음슴체 사용</strong> <span class="no-go">❌️</span>(1회부터 경고)
+            </li>
+            <li>
+                <strong>투표는 관리진 허가 하에, 마감 시간 설정해서 올리기!</strong>
+                <span class="sub-text">✴️사적인 투표 금지, 항목추가 자제✴️</span>
+            </li>
+            <li>
+                <strong>상위권 팀의 지속적인 팀 해체,가을야구 못간다 발언</strong> <span class="no-go">❌️</span>
+                <span class="sub-text">(하위권 팀 팬들 박탈감이 큽니다)</span>
+            </li>
+            <li>
+                <strong>동행 직관 시 책임은 관리자가 아닌 본인에게 있습니다</strong>
+            </li>
+        </ul>
+        
+        <div class="button-container">
+            <p>공지 사항, 방에 대한 문의&건의는 아래 버튼으로!</p>
+            <a href="https://open.kakao.com/o/ss4yn4th" class="contact-button">
+                ⚾️ 문의방 ⚾️ (비번 1985)
+            </a>
+        </div>
+    </div>
+</body>
+</html>
